@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-02",
+  "checked": "2026-12-02",
   "courses": {
     "CS10": {
       "catalogCode": "COMPSCI 10",
@@ -445,10 +445,58 @@
         }
       ]
     },
+    "CS194": {
+      "catalogCode": "COMPSCI 194",
+      "title": "Special Topics",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "Consent of instructor.",
+          "groups": []
+        }
+      ]
+    },
     "CS195": {
       "catalogCode": "COMPSCI 195",
       "title": "Social Implications of Computer Technology",
       "rules": []
+    },
+    "CS198": {
+      "catalogCode": "COMPSCI 198",
+      "title": "Directed Group Studies for Advanced Undergraduates",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "2.0 GPA or better; 60 units completed.",
+          "groups": []
+        }
+      ]
+    },
+    "CS36": {
+      "catalogCode": "COMPSCI 36",
+      "title": "CS Scholars Seminar: The Educational Climate in CS & CS61A technical discussions",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "Prerequisite satisfied Concurrently: Participating in the CS Scholars program, and concurrently taking COMPSCI 61A.",
+          "groups": []
+        }
+      ]
+    },
+    "CS39": {
+      "catalogCode": "COMPSCI 39",
+      "title": "Freshman/Sophomore Seminar",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "Priority given to freshmen and sophomores.",
+          "groups": []
+        }
+      ]
     },
     "CS47A": {
       "catalogCode": "COMPSCI 47A",
@@ -596,6 +644,18 @@
           "type": "Prerequisite",
           "condition": "freeformText",
           "text": "Sophomore mathematical maturity, and programming experience equivalent to that gained in 3 or the Advanced Placement Computer Science A course.",
+          "groups": []
+        }
+      ]
+    },
+    "CS84": {
+      "catalogCode": "COMPSCI 84",
+      "title": "Sophomore Seminar",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "At discretion of instructor.",
           "groups": []
         }
       ]
@@ -1120,6 +1180,47 @@
         }
       ]
     },
+    "EE194": {
+      "catalogCode": "ELENG 194",
+      "title": "Special Topics",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "Consent of instructor.",
+          "groups": []
+        }
+      ]
+    },
+    "EE198": {
+      "catalogCode": "ELENG 198",
+      "title": "Directed Group Study for Advanced Undergraduates",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "2.0 GPA or better; 60 units completed.",
+          "groups": []
+        }
+      ]
+    },
+    "EE24": {
+      "catalogCode": "ELENG 24",
+      "title": "Freshman Seminar",
+      "rules": []
+    },
+    "EE39": {
+      "catalogCode": "ELENG 39",
+      "title": "Freshman/Sophomore Seminar",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "Priority given to freshmen and sophomores.",
+          "groups": []
+        }
+      ]
+    },
     "EE64": {
       "catalogCode": "ELENG 64",
       "title": "Introduction to Circuits & Devices",
@@ -1157,6 +1258,23 @@
           ]
         }
       ]
+    },
+    "EE84": {
+      "catalogCode": "ELENG 84",
+      "title": "Sophomore Seminar",
+      "rules": [
+        {
+          "type": "Prerequisite",
+          "condition": "freeformText",
+          "text": "At discretion of instructor.",
+          "groups": []
+        }
+      ]
+    },
+    "EE98": {
+      "catalogCode": "ELENG 98",
+      "title": "Directed Group Study for Undergraduates",
+      "rules": []
     },
     "EEC106A": {
       "catalogCode": "EECS C106A",
